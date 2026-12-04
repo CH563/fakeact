@@ -80,7 +80,7 @@ const initialSpeed = [0.5, 1, 2, 4].includes(requestedSpeed) ? requestedSpeed : 
                     modules.map((module) => (
                         <a
                             class='justify-center inline-block text-center rounded-sm text-sm font-semibold py-3 px-4 bg-slate-800 text-white hover:bg-slate-700'
-                            href={`/module/${module}`}
+                            href={`/module/${module}/`}
                         >
                             {getModuleDisplayName(module)}
                         </a>
